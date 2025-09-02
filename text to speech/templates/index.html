@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text to Speech Converter</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+      margin-bottom: 20px;
+    }
+    textarea {
+      width: 60%;
+      height: 120px;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      font-size: 1rem;
+      margin-bottom: 20px;
+      resize: none;
+    }
+    button {
+      padding: 12px 28px;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(145deg, #ff9966, #ff5e62);
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 1rem;
+      color: #fff;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>🎤 Text to Speech Converter</h1>
+  <form action="/speak" method="post">
+    <textarea name="text" placeholder="Enter your text here..." required></textarea><br>
+    <button type="submit">🔊 Convert</button>
+  </form>
+  <footer>Developed by Harsh</footer>
+</body>
+</html>
